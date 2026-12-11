@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "test": "python3 -m unittest",
+    "test": "python3 -m unittest && node snapshot.mjs --test",
     "build": "tsc --noEmit --skipLibCheck --jsx react-jsx --moduleResolution bundler --module esnext --target es2022 --allowArbitraryExtensions --noImplicitAny false main.tsx && vite build",
     "dev": "vite"
   },

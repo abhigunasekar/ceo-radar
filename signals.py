@@ -16,6 +16,19 @@ def signals(db,companies,people,get,attempt,clean,day):
    if a['url'].startswith('https://'):leads[a['title']]=a['url']
  attempt('Google News',news)
  attempt('GDELT',gdelt)
+ def stories(base,match):
+  if 'sec.gov' in base:
+   xml=ET.fromstring(get(base))
+   for item in xml.findall('{*}entry'):
+    if '5.02' in item.findtext('{*}summary',''):
+     url=item.find('{*}link').get('href','')
+     if url.startswith('https://'):leads[item.findtext('{*}title')]=url
+   return
+  for url,text in re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>',get(base),re.S):
+   title=clean(text)
+   if match in url and 18<len(title)<200 and urljoin(base,url).startswith('https://'):leads[title]=urljoin(base,url)
+ for base,match in [('https://www.alumni.hbs.edu/','stories'),('https://www.mckinsey.com/alumni/news-and-events/global-news','alumni-news/'),('https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&output=atom','/Archives/')]:
+  attempt(base,lambda:stories(base,match))
  db['leads']=dict(list(leads.items())[-80:])
  def team(c,base,prefix):
   page=get(base)
@@ -33,5 +46,5 @@ def signals(db,companies,people,get,attempt,clean,day):
    link=re.search(r'href="(https://(?:www\.)?linkedin\.com/in/[^"?]+)"',raw)
    people[name]=dict(first=day,company=c,source=url,title=title[1],hbs=hbs,mck=mck,focus=companies[c]['business'],career=('McKinsey → ' if mck else '')+c,status='Extracted · review biography',linkedin=link[1] if link and name.lower().split()[-1] in link[1].lower() else '')
   for url in sorted(urls,key=lambda u:hashlib.md5((day+u).encode()).digest())[:6]:attempt(url,lambda:bio(url))
- for c,url in [('Advent International','https://www.adventinternational.com/our-team/'),('KKR Capstone','https://www.kkr.com/about/our-people/'),('General Atlantic','https://www.generalatlantic.com/people/our-people/')]:
-  attempt(c+' team',lambda:team(c,url,url.replace('people/our-people/','people/')))
+ for c,url in [('Advent International','https://www.adventinternational.com/our-team/'),('KKR Capstone','https://www.kkr.com/about/our-people/'),('General Atlantic','https://www.generalatlantic.com/our-team/')]:
+  attempt(c+' team',lambda:team(c,url,url.replace('generalatlantic.com/our-team/','generalatlantic.com/people/')))

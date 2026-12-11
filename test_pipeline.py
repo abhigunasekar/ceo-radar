@@ -15,3 +15,10 @@ class Tests(unittest.TestCase):
    self.assertFalse(r.jobs['a:test/1']['active'])
  def test_data(self):
   self.assertTrue(all(j['source'].startswith('https://') and j['company'] in r.companies for j in r.jobs.values()))
+ def test_leadership(self):
+  from leadership import profiles
+  page='<script type="application/ld+json">{"@type":"Person","name":"Test Person","jobTitle":"CEO","description":"MBA from Harvard Business School in 2010. Joined Example in 2020 from McKinsey."}</script>'
+  item=dict(profiles(page,'https://example.org','Example','2026-01-01',r.clean))['Test Person']
+  self.assertEqual(item['possibleExit'],'2020')
+  self.assertTrue(item['hbs'])
+  self.assertNotIn('direct',item)
