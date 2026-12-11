@@ -1,0 +1,1052 @@
+{
+ "companies": {
+  "Thrive Holdings": {
+   "first": "2026-12-11",
+   "site": "https://thriveholdings.com",
+   "industry": "AI operations",
+   "business": "AI-enabled services",
+   "location": "New York",
+   "ownership": "Private",
+   "board": "a:thriveholdings",
+   "source": "https://thriveholdings.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Long Lake": {
+   "first": "2026-12-11",
+   "site": "https://longlake.com",
+   "industry": "AI operations",
+   "business": "Technology-led acquisitions",
+   "location": "",
+   "ownership": "Private",
+   "board": "a:longlake",
+   "source": "https://longlake.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Percepta": {
+   "first": "2026-12-11",
+   "site": "https://www.percepta.ai",
+   "industry": "AI operations",
+   "business": "Applied AI engineering",
+   "location": "",
+   "ownership": "",
+   "board": "a:percepta",
+   "source": "https://www.percepta.ai",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://www.percepta.ai/careers",
+   "history": {
+    "2026-12-11": 0
+   }
+  },
+  "Sierra": {
+   "first": "2026-12-11",
+   "site": "https://sierra.ai",
+   "industry": "AI",
+   "business": "Customer service agents",
+   "location": "San Francisco",
+   "ownership": "Venture-backed",
+   "board": "a:sierra",
+   "source": "https://sierra.ai",
+   "status": "Watchlist · metadata provisional",
+   "history": {
+    "2026-12-11": 3
+   }
+  },
+  "Palantir": {
+   "first": "2026-12-11",
+   "site": "https://palantir.com",
+   "industry": "Software",
+   "business": "Operational data platforms",
+   "location": "Denver",
+   "ownership": "Public",
+   "board": "l:palantir",
+   "source": "https://palantir.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {
+    "2026-12-11": 0
+   }
+  },
+  "Harvey": {
+   "first": "2026-12-11",
+   "site": "https://harvey.ai",
+   "industry": "AI",
+   "business": "Legal workflows",
+   "location": "San Francisco",
+   "ownership": "Venture-backed",
+   "board": "a:harvey",
+   "source": "https://harvey.ai",
+   "status": "Watchlist · metadata provisional",
+   "history": {
+    "2026-12-11": 2
+   }
+  },
+  "Constellation Software": {
+   "first": "2026-12-11",
+   "site": "https://csisoftware.com",
+   "industry": "Permanent capital",
+   "business": "Vertical software acquisitions",
+   "location": "Toronto",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://csisoftware.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Roper Technologies": {
+   "first": "2026-12-11",
+   "site": "https://ropertech.com",
+   "industry": "Permanent capital",
+   "business": "Niche software and technology",
+   "location": "Sarasota",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://ropertech.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Tiny": {
+   "first": "2026-12-11",
+   "site": "https://tiny.com",
+   "industry": "Permanent capital",
+   "business": "Digital business acquisitions",
+   "location": "Victoria",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://tiny.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Berkshire Hathaway": {
+   "first": "2026-12-11",
+   "site": "https://berkshirehathaway.com",
+   "industry": "Permanent capital",
+   "business": "Diversified holding company",
+   "location": "Omaha",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://berkshirehathaway.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Danaher": {
+   "first": "2026-12-11",
+   "site": "https://danaher.com",
+   "industry": "Industrials",
+   "business": "Life sciences and diagnostics",
+   "location": "Washington DC",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://danaher.com",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://jobs.danaher.com/global/en",
+   "history": {}
+  },
+  "Fortive": {
+   "first": "2026-12-11",
+   "site": "https://fortive.com",
+   "industry": "Industrials",
+   "business": "Industrial technology",
+   "location": "Everett",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://fortive.com",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://careers.fortive.com/",
+   "history": {}
+  },
+  "TransDigm": {
+   "first": "2026-12-11",
+   "site": "https://transdigm.com",
+   "industry": "Industrials",
+   "business": "Aerospace components",
+   "location": "Cleveland",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://transdigm.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "KKR Capstone": {
+   "first": "2026-12-11",
+   "site": "https://kkr.com",
+   "industry": "Private equity",
+   "business": "Portfolio operations at KKR",
+   "location": "New York",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://kkr.com",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://kkr.com/careers",
+   "history": {}
+  },
+  "Blackstone": {
+   "first": "2026-12-11",
+   "site": "https://blackstone.com",
+   "industry": "Private equity",
+   "business": "Alternative asset management",
+   "location": "New York",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://blackstone.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Apollo": {
+   "first": "2026-12-11",
+   "site": "https://apollo.com",
+   "industry": "Private equity",
+   "business": "Credit and equity investing",
+   "location": "New York",
+   "ownership": "Public",
+   "board": "",
+   "source": "https://apollo.com",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://apollo.com/careers",
+   "history": {}
+  },
+  "Vista Equity Partners": {
+   "first": "2026-12-11",
+   "site": "https://vistaequitypartners.com",
+   "industry": "Private equity",
+   "business": "Enterprise software investing",
+   "location": "Austin",
+   "ownership": "Private",
+   "board": "",
+   "source": "https://vistaequitypartners.com",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://www.vistaequitypartners.com/careers/",
+   "history": {}
+  },
+  "General Atlantic": {
+   "first": "2026-12-11",
+   "site": "https://generalatlantic.com",
+   "industry": "Private equity",
+   "business": "Growth investing",
+   "location": "New York",
+   "ownership": "Private",
+   "board": "g:generalatlantic",
+   "source": "https://generalatlantic.com",
+   "status": "Watchlist · metadata provisional",
+   "careers": "https://www.generalatlantic.com/careers/",
+   "history": {
+    "2026-12-11": 0
+   }
+  },
+  "Advent International": {
+   "first": "2026-12-11",
+   "site": "https://adventinternational.com",
+   "industry": "Private equity",
+   "business": "Global buyouts",
+   "location": "Boston",
+   "ownership": "Private",
+   "board": "",
+   "source": "https://adventinternational.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Bain Capital": {
+   "first": "2026-12-11",
+   "site": "https://baincapital.com",
+   "industry": "Private equity",
+   "business": "Alternative investments",
+   "location": "Boston",
+   "ownership": "Private",
+   "board": "",
+   "source": "https://baincapital.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Thoma Bravo": {
+   "first": "2026-12-11",
+   "site": "https://thomabravo.com",
+   "industry": "Private equity",
+   "business": "Software buyouts",
+   "location": "Chicago",
+   "ownership": "Private",
+   "board": "",
+   "source": "https://thomabravo.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Stripe": {
+   "first": "2026-12-11",
+   "site": "https://stripe.com",
+   "industry": "Fintech",
+   "business": "Payments infrastructure",
+   "location": "South San Francisco / Dublin",
+   "ownership": "Private",
+   "board": "g:stripe",
+   "source": "https://stripe.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {
+    "2026-12-11": 16
+   }
+  },
+  "Databricks": {
+   "first": "2026-12-11",
+   "site": "https://databricks.com",
+   "industry": "Software",
+   "business": "Data infrastructure",
+   "location": "San Francisco",
+   "ownership": "Private",
+   "board": "g:databricks",
+   "source": "https://databricks.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {
+    "2026-12-11": 4
+   }
+  },
+  "Ramp": {
+   "first": "2026-12-11",
+   "site": "https://ramp.com",
+   "industry": "Fintech",
+   "business": "Spend management",
+   "location": "New York",
+   "ownership": "Private",
+   "board": "a:ramp",
+   "source": "https://ramp.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {
+    "2026-12-11": 2
+   }
+  },
+  "Anduril": {
+   "first": "2026-12-11",
+   "site": "https://anduril.com",
+   "industry": "Industrials",
+   "business": "Defense technology",
+   "location": "Costa Mesa",
+   "ownership": "Private",
+   "board": "g:andurilindustries",
+   "source": "https://anduril.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "ServiceNow": {
+   "first": "2026-12-11",
+   "site": "https://servicenow.com",
+   "industry": "Software",
+   "business": "Enterprise workflow automation",
+   "location": "Santa Clara",
+   "ownership": "Public",
+   "board": "s:servicenow",
+   "source": "https://servicenow.com",
+   "status": "Watchlist · metadata provisional",
+   "history": {}
+  },
+  "Posh": {
+   "site": "https://www.poshenergy.com",
+   "source": "https://www.ycombinator.com/companies/posh",
+   "industry": "Industrials",
+   "location": "San Francisco, CA, USA",
+   "size": 10,
+   "stage": "Early",
+   "business": "Turning power into AI compute at speed with modular data centers at…",
+   "first": "2026-12-11",
+   "status": "YC directory · reported",
+   "history": {}
+  },
+  "BusinessOnBot": {
+   "site": "https://www.businessonbot.com/",
+   "source": "https://www.ycombinator.com/companies/businessonbot",
+   "industry": "B2B",
+   "location": "Bengaluru, KA, India",
+   "size": 25,
+   "stage": "Early",
+   "business": "Automated user acquisition & selling on WhatsApp for businesses",
+   "first": "2026-12-11",
+   "status": "YC directory · reported",
+   "history": {}
+  },
+  "Aravolta": {
+   "site": "https://www.aravolta.com/",
+   "source": "https://www.ycombinator.com/companies/aravolta",
+   "industry": "B2B",
+   "location": "Indianapolis, IN, USA",
+   "size": 4,
+   "stage": "Early",
+   "business": "Software to monitor, control, and optimize data centers.",
+   "first": "2026-12-11",
+   "status": "YC directory · reported",
+   "history": {}
+  },
+  "Starcloud": {
+   "site": "https://www.starcloud.com/",
+   "source": "https://www.ycombinator.com/companies/starcloud",
+   "industry": "Industrials",
+   "location": "Seattle, WA, USA",
+   "size": 12,
+   "stage": "Early",
+   "business": "Data centers in space",
+   "first": "2026-12-11",
+   "status": "YC directory · reported",
+   "history": {}
+  }
+ },
+ "jobs": {
+  "g:stripe/8287910": {
+   "title": "AI Transformation Lead, Marketing",
+   "role": "AI Transformation",
+   "source": "https://stripe.com/jobs/search?gh_jid=8287910",
+   "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+   "pay": "",
+   "posted": "2026-11-20",
+   "evidence": [
+    "",
+    "",
+    "ve in that environment. Minimum requirements 5+ years of professional experience in a role requiring diagnostic thinking, problem-solving, and cr",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8354566": {
+   "title": "AMER Data Analyst - Sales Strategy and Operations",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8354566",
+   "location": "Chicago, US Remote, SF, NYC, Seattle",
+   "pay": "",
+   "posted": "2026-11-05",
+   "evidence": [
+    "",
+    "",
+    "s, not a requirement. Minimum requirements 3–5 years of work experience in B2B sales strategy and operations and/or business analytics, ",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8421413": {
+   "title": "Business Operations",
+   "role": "Business Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8421413",
+   "location": "San Francisco, CA ",
+   "pay": "",
+   "posted": "2026-11-27",
+   "evidence": [
+    "",
+    "",
+    "ness administration or a related field, plus 2 years of experience in customer-facing product support roles with a focus on trouble",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/7584016": {
+   "title": "Campaign Strategy & Operations Manager",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=7584016",
+   "location": "San Francisco, Seattle, New York, Chicago, Remote in the US",
+   "pay": "",
+   "posted": "2026-03-04",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8329719": {
+   "title": "Marketing Strategy & Operations Business Partner, OCMO",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8329719",
+   "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US ",
+   "pay": "",
+   "posted": "2026-10-28",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 10 years of experience in consulting, strategy and operations, business operations, pro",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8384782": {
+   "title": "Marketing Strategy & Operations Lead, Global Demand, Campaigns, Field Marketing",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8384782",
+   "location": "San Francisco, New York, Seattle, Chicago, Atlanta, Remote in the US",
+   "pay": "",
+   "posted": "2026-11-19",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 10 years of experience in consulting, strategy and operations, business operations, pro",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8421263": {
+   "title": "Product Strategy & Operations, Crypto S&O",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8421263",
+   "location": "New York, NY",
+   "pay": "$161,637 - $238,700",
+   "posted": "2026-11-27",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8212667": {
+   "title": "Sales Strategy and Operations, Mergers and Acquisitions",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8212667",
+   "location": "South San Francisco, CA",
+   "pay": "",
+   "posted": "2026-09-22",
+   "evidence": [
+    "",
+    "",
+    ", Economics, Management, or a related field. 10+ years of experience in sales strategy and operations, revenue operations, M&amp;A in",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8164674": {
+   "title": "Sales Strategy & Operations Analyst",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8164674",
+   "location": "Chicago",
+   "pay": "",
+   "posted": "2026-09-01",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum Requirements 5+ years of work experience in sales/business operations, data science, investment banking, ",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8106775": {
+   "title": "Sales Strategy & Operations Business Partner",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8106775",
+   "location": "Sydney",
+   "pay": "",
+   "posted": "2026-08-11",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8234710": {
+   "title": "Startup Products Strategy & Operations, Insights & Analytics",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8234710",
+   "location": "Remote US",
+   "pay": "",
+   "posted": "2026-10-30",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 5+ years of experience in strategy and operations, business analytics, management consu",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8248415": {
+   "title": "Startup Products Strategy & Operations, Product Strategy",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8248415",
+   "location": "US-Remote",
+   "pay": "",
+   "posted": "2026-10-30",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 5+ years of experience in strategy and operations, product strategy, product management",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8155580": {
+   "title": "Strategic Business Performance, Central Strategy & Operations",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8155580",
+   "location": "US-Chicago, US-Remote, US-Seattle, US-San Francisco",
+   "pay": "",
+   "posted": "2026-08-27",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 12+ years of experience in product/data analytics within product organizations or strate",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8224620": {
+   "title": "Strategy & Operations Business Partner, Customer Success",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8224620",
+   "location": "Chicago, US",
+   "pay": "",
+   "posted": "2026-09-25",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 7+ years of work experience, with a significant portion in strategic / operational roles at ",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8171095": {
+   "title": "Strategy & Operations, Infrastructure",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8171095",
+   "location": "Remote US",
+   "pay": "",
+   "posted": "2026-09-14",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 12+ years of experience in strategy &amp; operations, data science, finance, product man",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:stripe/8053933": {
+   "title": "Strategy & Ops, Enterprise",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8053933",
+   "location": "San Francisco",
+   "pay": "",
+   "posted": "2026-07-31",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 7+ years of experience in strategy and operations, product strategy, product management",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-11"
+  },
+  "g:databricks/7803651002": {
+   "title": "AI Transformation Leader",
+   "role": "AI Transformation",
+   "source": "https://databricks.com/company/careers/open-positions/job?gh_jid=7803651002",
+   "location": "United States",
+   "pay": "",
+   "posted": "2026-08-25",
+   "evidence": [
+    "",
+    "",
+    "sformation capabilities Experience: At least 15 years of experience in digital/AI transformation in enterprises, either as an operat",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Databricks",
+   "first": "2026-12-11"
+  },
+  "g:databricks/8948986002": {
+   "title": "Industry Executive, Intel Community (AI Transformation)",
+   "role": "AI Transformation",
+   "source": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948986002",
+   "location": "Remote - Washington D.C.",
+   "pay": "",
+   "posted": "2026-11-20",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Databricks",
+   "first": "2026-12-11"
+  },
+  "g:databricks/8439170002": {
+   "title": "Sr. Strategy & Operations Program Lead, Accenture Business Group",
+   "role": "Strategy & Operations",
+   "source": "https://databricks.com/company/careers/open-positions/job?gh_jid=8439170002",
+   "location": "United States",
+   "pay": "",
+   "posted": "2026-03-11",
+   "evidence": [
+    "",
+    "",
+    "ining rigor, transparency, and auditability. 15+ years of experience in program/portfolio management, partner operations, or strategi",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Databricks",
+   "first": "2026-12-11"
+  },
+  "g:databricks/8582993002": {
+   "title": "Strategy & Operations Manager - Demand Gen Programs (APJ)",
+   "role": "Strategy & Operations",
+   "source": "https://databricks.com/company/careers/open-positions/job?gh_jid=8582993002",
+   "location": "Singapore",
+   "pay": "",
+   "posted": "2026-06-25",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Databricks",
+   "first": "2026-12-11"
+  },
+  "a:sierra/03424869-528d-4db1-b099-5d7f736d1a39": {
+   "title": "RFP Strategy & Operations Analyst",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/Sierra/03424869-528d-4db1-b099-5d7f736d1a39/application",
+   "location": "San Francisco, CA",
+   "pay": "$150K – $180K • Offers Equity",
+   "posted": "2026-11-24",
+   "evidence": [
+    "",
+    "",
+    "ra's best foot forward WHAT YOU’LL BRING - 2-3 years of experience at a high-growth technology company in product operations, reven",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Sierra",
+   "first": "2026-12-11"
+  },
+  "a:sierra/ff028e8c-4406-4888-bfef-69646be37cb8": {
+   "title": "RFP Strategy & Operations, Public Sector",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/Sierra/ff028e8c-4406-4888-bfef-69646be37cb8/application",
+   "location": "San Francisco, CA",
+   "pay": "$180K – $220K • Offers Equity",
+   "posted": "2026-11-24",
+   "evidence": [
+    "",
+    "",
+    "ons itself in government WHAT YOU'LL BRING - 2+ years of experience in proposal writing, technical writing, product operations, reve",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Sierra",
+   "first": "2026-12-11"
+  },
+  "a:sierra/375aac8b-28f9-4122-b739-706b2c8565bb": {
+   "title": "Marketing Strategy & Operations",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/Sierra/375aac8b-28f9-4122-b739-706b2c8565bb/application",
+   "location": "San Francisco, CA",
+   "pay": "$150K – $180K • Offers Equity",
+   "posted": "2026-12-03",
+   "evidence": [
+    "",
+    "",
+    "ng should invest next WHAT YOU'LL BRING: - 2-4 years of experience at a high-growth enterprise B2B technology company in marketing ",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Sierra",
+   "first": "2026-12-11"
+  },
+  "a:harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98": {
+   "title": "GTM Strategy & Operations",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98/application",
+   "location": "New York",
+   "pay": "$136K – $204K • Offers Equity • Offers Bonus",
+   "posted": "2026-11-04",
+   "evidence": [
+    "",
+    "",
+    " rather than pure analytics. WHAT YOU HAVE - 4+ years of experience in Revenue Operations, GTM Strategy & Operations, consulting, or",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Harvey",
+   "first": "2026-12-11"
+  },
+  "a:harvey/0eeba998-e84a-4f37-a8f5-2ddd7399bd50": {
+   "title": "GTM Strategy & Operations, EMEA",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/harvey/0eeba998-e84a-4f37-a8f5-2ddd7399bd50/application",
+   "location": "London",
+   "pay": "",
+   "posted": "2026-11-17",
+   "evidence": [
+    "",
+    "",
+    "and speed up sales execution WHAT YOU HAVE - 6+ years of experience in Revenue Operations, GTM Strategy & Operations, Consulting, or",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Harvey",
+   "first": "2026-12-11"
+  },
+  "a:ramp/afe866c3-3725-4416-9e5f-530ed89b295d": {
+   "title": "Manager, Scaled Customer Activation Strategy & Operations",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/ramp/afe866c3-3725-4416-9e5f-530ed89b295d/application",
+   "location": "San Francisco, CA",
+   "pay": "$146,600 – $233,975 • Offers Equity • Offers Commission • Multiple Ranges",
+   "posted": "2026-06-29",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Ramp",
+   "first": "2026-12-11"
+  },
+  "a:ramp/fe280d10-4258-420a-b0bb-0dc9021bd803": {
+   "title": "Senior Manager, Customer Experience Strategy & Operations",
+   "role": "Strategy & Operations",
+   "source": "https://jobs.ashbyhq.com/ramp/fe280d10-4258-420a-b0bb-0dc9021bd803/application",
+   "location": "New York, NY (HQ)",
+   "pay": "$175K – $250K • Offers Equity • Offers Bonus",
+   "posted": "2026-11-03",
+   "evidence": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "checked": "2026-12-11",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Ramp",
+   "first": "2026-12-11"
+  }
+ },
+ "people": {
+  "Rafael Rivera": {
+   "first": "2026-12-11",
+   "company": "KKR Capstone",
+   "title": "Director",
+   "location": "New York",
+   "hbs": true,
+   "direct": 2024,
+   "mck": true,
+   "career": "McKinsey associate partner → Capstone",
+   "focus": "Employee ownership and organizational design",
+   "source": "https://www.kkr.com/about/our-people/rafael-rivera",
+   "other": "Harvard Kennedy School",
+   "status": "Verified · employer biography"
+  },
+  "Jay Shah": {
+   "first": "2026-12-11",
+   "company": "KKR Capstone",
+   "title": "Principal",
+   "location": "Menlo Park",
+   "hbs": true,
+   "direct": null,
+   "mck": true,
+   "career": "McKinsey and Sycamore Partners → Capstone",
+   "focus": "Software portfolio operations",
+   "source": "https://www.kkr.com/about/our-people/jay-shah",
+   "other": "",
+   "status": "Verified · employer biography"
+  },
+  "Sarah Smith": {
+   "first": "2026-12-11",
+   "company": "Advent International",
+   "title": "Managing Director, Co-Head of LP Services",
+   "location": "New York",
+   "hbs": true,
+   "direct": 2007,
+   "mck": true,
+   "career": "McKinsey → Advent investing → LP services",
+   "focus": "Fundraising and investor relations",
+   "source": "https://www.adventinternational.com/our-team/sarah-smith/",
+   "other": "",
+   "status": "Verified · employer biography"
+  },
+  "Rodney Zemmel": {
+   "first": "2026-12-11",
+   "company": "Blackstone",
+   "title": "Global Head of the Blackstone Operating Team",
+   "location": "New York",
+   "hbs": false,
+   "direct": 2025,
+   "mck": true,
+   "career": "McKinsey Digital → Blackstone",
+   "focus": "AI transformation across portfolio companies",
+   "source": "https://www.blackstone.com/people/rodney-zemmel/",
+   "other": "",
+   "status": "Verified · employer biography"
+  },
+  "David Buckley": {
+   "first": "2026-12-11",
+   "company": "General Atlantic",
+   "title": "Managing Director, Global Head of Growth Acceleration",
+   "location": "New York",
+   "hbs": false,
+   "direct": 2011,
+   "mck": true,
+   "career": "US Army → McKinsey → General Atlantic",
+   "focus": "Pricing and commercial diligence",
+   "source": "https://www.generalatlantic.com/people/david-buckley/",
+   "other": "",
+   "status": "Verified · employer biography"
+  },
+  "Jasmine Azizi": {
+   "first": "2026-12-11",
+   "company": "Advent International",
+   "source": "https://www.adventinternational.com/our-team/jasmine-azizi/",
+   "title": "Vice President",
+   "hbs": true,
+   "mck": false,
+   "focus": "Global buyouts",
+   "career": "Advent International",
+   "status": "Extracted · review biography",
+   "linkedin": "https://www.linkedin.com/in/jasmine-azizi-73913437/"
+  },
+  "Johannes Arzner": {
+   "first": "2026-12-11",
+   "company": "Advent International",
+   "source": "https://www.adventinternational.com/our-team/johannes-arzner/",
+   "title": "Managing Director",
+   "hbs": true,
+   "mck": false,
+   "focus": "Global buyouts",
+   "career": "Advent International",
+   "status": "Extracted · review biography",
+   "linkedin": ""
+  }
+ },
+ "health": {
+  "YC hiring": "OK",
+  "a:thriveholdings": "404",
+  "Roper Technologies careers": "CalledProcessError",
+  "l:palantir": "OK",
+  "a:longlake": "404",
+  "Percepta careers": "OK",
+  "Constellation Software careers": "OK",
+  "a:sierra": "OK",
+  "Tiny careers": "OK",
+  "Berkshire Hathaway careers": "OK",
+  "a:harvey": "OK",
+  "Danaher careers": "OK",
+  "Fortive careers": "OK",
+  "a:percepta": "OK",
+  "Blackstone careers": "robots 403 ",
+  "TransDigm careers": "403",
+  "Bain Capital careers": "domain",
+  "KKR Capstone careers": "OK",
+  "g:stripe": "OK",
+  "General Atlantic careers": "OK",
+  "Apollo careers": "OK",
+  "Vista Equity Partners careers": "OK",
+  "s:servicenow": "robots",
+  "Thoma Bravo careers": "OK",
+  "a:ramp": "OK",
+  "g:databricks": "OK",
+  "BusinessOnBot careers": "OK",
+  "g:generalatlantic": "OK",
+  "Starcloud careers": "OK",
+  "Aravolta careers": "OK",
+  "Posh careers": "OK",
+  "g:andurilindustries": "CalledProcessError",
+  "Advent International careers": "OK",
+  "Google News": "robots",
+  "GDELT": "429",
+  "https://www.adventinternational.com/our-team/richard-abbott/": "OK",
+  "https://www.adventinternational.com/our-team/rocco-arcieri/": "OK",
+  "https://www.adventinternational.com/our-team/jasmine-azizi/": "OK",
+  "https://www.adventinternational.com/our-team/manuel-almagro/": "OK",
+  "https://www.adventinternational.com/our-team/johannes-arzner/": "OK",
+  "https://www.adventinternational.com/our-team/jorge-familiar-avalos/": "OK",
+  "Advent International team": "OK",
+  "https://www.kkr.com/about/our-people/joseph-bae": "OK",
+  "https://www.kkr.com/about/our-people/george-roberts": "OK",
+  "https://www.kkr.com/about/our-people/firm-advisors": "OK",
+  "https://www.kkr.com/about/our-people/henry-kravis": "OK",
+  "https://www.kkr.com/about/our-people/katie-sudol": "OK",
+  "https://www.kkr.com/about/our-people/scott-nuttall": "OK",
+  "KKR Capstone team": "OK",
+  "General Atlantic team": "404"
+ },
+ "updated": "2026-12-11T16:35:12.060395-06:00",
+ "leads": {}
+}
