@@ -12,10 +12,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 6,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 6,
+   "rank": 14,
+   "ranked": "2026-12-12",
+   "change": -8
   },
   "Long Lake": {
    "first": "2026-12-11",
@@ -28,14 +28,15 @@
    "source": "https://llmh.com",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 0
+    "2026-12-11": 0,
+    "2026-12-12": 0
    },
    "careers": "https://llmh.com/careers",
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 10,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 10,
+   "rank": 8,
+   "ranked": "2026-12-12",
+   "change": 2
   },
   "Percepta": {
    "first": "2026-12-11",
@@ -49,13 +50,14 @@
    "status": "Watchlist · metadata provisional",
    "careers": "https://www.percepta.ai/careers",
    "history": {
-    "2026-12-11": 0
+    "2026-12-11": 0,
+    "2026-12-12": 0
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 7,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 7,
+   "rank": 6,
+   "ranked": "2026-12-12",
+   "change": 1
   },
   "Sierra": {
    "first": "2026-12-11",
@@ -68,13 +70,14 @@
    "source": "https://sierra.ai",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 3
+    "2026-12-11": 3,
+    "2026-12-12": 3
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 26,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 26,
+   "rank": 9,
+   "ranked": "2026-12-12",
+   "change": 17
   },
   "Palantir": {
    "first": "2026-12-11",
@@ -87,13 +90,14 @@
    "source": "https://palantir.com",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 0
+    "2026-12-11": 0,
+    "2026-12-12": 0
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 8,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 8,
+   "rank": 7,
+   "ranked": "2026-12-12",
+   "change": 1
   },
   "Harvey": {
    "first": "2026-12-11",
@@ -106,13 +110,14 @@
    "source": "https://harvey.ai",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-12": 2
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 27,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 27,
+   "rank": 10,
+   "ranked": "2026-12-12",
+   "change": 17
   },
   "Constellation Software": {
    "first": "2026-12-11",
@@ -126,10 +131,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 11,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 11,
+   "rank": 16,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "Roper Technologies": {
    "first": "2026-12-11",
@@ -143,10 +148,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 12,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 12,
+   "rank": 17,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "Tiny": {
    "first": "2026-12-11",
@@ -160,10 +165,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 13,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 13,
+   "rank": 18,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "Berkshire Hathaway": {
    "first": "2026-12-11",
@@ -176,11 +181,11 @@
    "source": "https://berkshirehathaway.com",
    "status": "Watchlist · metadata provisional",
    "history": {},
-   "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 14,
-   "ranked": "2026-12-11",
-   "change": null
+   "scanned": "2026-12-12",
+   "previous": 14,
+   "rank": 19,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "Danaher": {
    "first": "2026-12-11",
@@ -195,10 +200,10 @@
    "careers": "https://jobs.danaher.com/global/en",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 19,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 19,
+   "rank": 25,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "Fortive": {
    "first": "2026-12-11",
@@ -213,10 +218,10 @@
    "careers": "https://careers.fortive.com/",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 20,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 20,
+   "rank": 26,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "TransDigm": {
    "first": "2026-12-11",
@@ -230,10 +235,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 21,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 21,
+   "rank": 27,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "KKR Capstone": {
    "first": "2026-12-11",
@@ -248,10 +253,10 @@
    "careers": "https://kkr.com/careers",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
+   "previous": 1,
    "rank": 1,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Blackstone": {
    "first": "2026-12-11",
@@ -265,10 +270,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
+   "previous": 5,
    "rank": 5,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Apollo": {
    "first": "2026-12-11",
@@ -282,11 +287,11 @@
    "status": "Watchlist · metadata provisional",
    "careers": "https://apollo.com/careers",
    "history": {},
-   "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 15,
-   "ranked": "2026-12-11",
-   "change": null
+   "scanned": "2026-12-12",
+   "previous": 15,
+   "rank": 20,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "Vista Equity Partners": {
    "first": "2026-12-11",
@@ -301,10 +306,10 @@
    "careers": "https://www.vistaequitypartners.com/careers/",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 16,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 16,
+   "rank": 21,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "General Atlantic": {
    "first": "2026-12-11",
@@ -318,13 +323,14 @@
    "status": "Watchlist · metadata provisional",
    "careers": "https://www.generalatlantic.com/careers/",
    "history": {
-    "2026-12-11": 0
+    "2026-12-11": 0,
+    "2026-12-12": 0
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 2,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 2,
+   "rank": 4,
+   "ranked": "2026-12-12",
+   "change": -2
   },
   "Advent International": {
    "first": "2026-12-11",
@@ -338,10 +344,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 3,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 3,
+   "rank": 2,
+   "ranked": "2026-12-12",
+   "change": 1
   },
   "Bain Capital": {
    "first": "2026-12-11",
@@ -355,10 +361,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 17,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 17,
+   "rank": 22,
+   "ranked": "2026-12-12",
+   "change": -5
   },
   "Thoma Bravo": {
    "first": "2026-12-11",
@@ -372,10 +378,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 4,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 4,
+   "rank": 3,
+   "ranked": "2026-12-12",
+   "change": 1
   },
   "Stripe": {
    "first": "2026-12-11",
@@ -388,13 +394,14 @@
    "source": "https://stripe.com",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 16
+    "2026-12-11": 16,
+    "2026-12-12": 16
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 28,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 28,
+   "rank": 11,
+   "ranked": "2026-12-12",
+   "change": 17
   },
   "Databricks": {
    "first": "2026-12-11",
@@ -407,13 +414,14 @@
    "source": "https://databricks.com",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 4
+    "2026-12-11": 4,
+    "2026-12-12": 4
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 29,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 29,
+   "rank": 12,
+   "ranked": "2026-12-12",
+   "change": 17
   },
   "Ramp": {
    "first": "2026-12-11",
@@ -426,13 +434,14 @@
    "source": "https://ramp.com",
    "status": "Watchlist · metadata provisional",
    "history": {
-    "2026-12-11": 2
+    "2026-12-11": 2,
+    "2026-12-12": 2
    },
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 30,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 30,
+   "rank": 13,
+   "ranked": "2026-12-12",
+   "change": 17
   },
   "Anduril": {
    "first": "2026-12-11",
@@ -446,10 +455,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 22,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 22,
+   "rank": 28,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "ServiceNow": {
    "first": "2026-12-11",
@@ -463,10 +472,10 @@
    "status": "Watchlist · metadata provisional",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 9,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 9,
+   "rank": 15,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "Posh": {
    "site": "https://www.poshenergy.com",
@@ -480,10 +489,10 @@
    "status": "YC directory · reported",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 23,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 23,
+   "rank": 29,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "BusinessOnBot": {
    "site": "https://www.businessonbot.com/",
@@ -497,10 +506,10 @@
    "status": "YC directory · reported",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 18,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 18,
+   "rank": 24,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "Aravolta": {
    "site": "https://www.aravolta.com/",
@@ -514,10 +523,10 @@
    "status": "YC directory · reported",
    "history": {},
    "scanned": "2026-12-11",
-   "previous": null,
-   "rank": 24,
-   "ranked": "2026-12-11",
-   "change": null
+   "previous": 24,
+   "rank": 30,
+   "ranked": "2026-12-12",
+   "change": -6
   },
   "Starcloud": {
    "site": "https://www.starcloud.com/",
@@ -531,9 +540,45 @@
    "status": "YC directory · reported",
    "history": {},
    "scanned": "2026-12-11",
+   "previous": 25,
+   "rank": 31,
+   "ranked": "2026-12-12",
+   "change": -6
+  },
+  "Keye": {
+   "site": "https://www.keye.co",
+   "source": "https://www.ycombinator.com/companies/keye",
+   "industry": "Fintech",
+   "location": "New York City, NY, USA",
+   "size": 3,
+   "stage": "Early",
+   "business": "The Smartest Private Equity Investor",
+   "first": "2026-12-12",
+   "status": "YC directory · reported",
+   "careers": "https://www.ycombinator.com/companies/keye/jobs",
+   "scanned": "2026-12-12",
+   "history": {},
    "previous": null,
-   "rank": 25,
-   "ranked": "2026-12-11",
+   "rank": 23,
+   "ranked": "2026-12-12",
+   "change": null
+  },
+  "SiPhox Health": {
+   "site": "https://www.siphoxhealth.com",
+   "source": "https://www.ycombinator.com/companies/siphox-health",
+   "industry": "Healthcare",
+   "location": "Boston, MA, USA",
+   "size": 63,
+   "stage": "Early",
+   "business": "At-Home health monitoring with silicon photonic chips for data centers",
+   "first": "2026-12-12",
+   "status": "YC directory · reported",
+   "careers": "https://www.linkedin.com/company/siphox-health/jobs/",
+   "scanned": "2026-12-12",
+   "history": {},
+   "previous": null,
+   "rank": 32,
+   "ranked": "2026-12-12",
    "change": null
   }
  },
@@ -551,14 +596,14 @@
     "ve in that environment. Minimum requirements 5+ years of professional experience in a role requiring diagnostic thinking, problem-solving, and cr",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 1,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8354566": {
@@ -574,14 +619,14 @@
     "s, not a requirement. Minimum requirements 3–5 years of work experience in B2B sales strategy and operations and/or business analytics, ",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 2,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8421413": {
@@ -597,14 +642,14 @@
     "ness administration or a related field, plus 2 years of experience in customer-facing product support roles with a focus on trouble",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 3,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/7584016": {
@@ -620,14 +665,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 4,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8329719": {
@@ -643,14 +688,14 @@
     "nus, not a requirement. Minimum requirements 10 years of experience in consulting, strategy and operations, business operations, pro",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 19,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8384782": {
@@ -666,14 +711,14 @@
     "nus, not a requirement. Minimum requirements 10 years of experience in consulting, strategy and operations, business operations, pro",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 20,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8421263": {
@@ -689,14 +734,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 5,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8212667": {
@@ -712,14 +757,14 @@
     ", Economics, Management, or a related field. 10+ years of experience in sales strategy and operations, revenue operations, M&amp;A in",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 21,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8164674": {
@@ -735,14 +780,14 @@
     "nus, not a requirement. Minimum Requirements 5+ years of work experience in sales/business operations, data science, investment banking, ",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 6,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8106775": {
@@ -758,14 +803,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 7,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8234710": {
@@ -781,14 +826,14 @@
     "nus, not a requirement. Minimum requirements 5+ years of experience in strategy and operations, business analytics, management consu",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 8,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8248415": {
@@ -804,14 +849,14 @@
     "nus, not a requirement. Minimum requirements 5+ years of experience in strategy and operations, product strategy, product management",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 9,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8155580": {
@@ -827,14 +872,14 @@
     "nus, not a requirement. Minimum requirements 12+ years of experience in product/data analytics within product organizations or strate",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 22,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8224620": {
@@ -850,14 +895,14 @@
     "nus, not a requirement. Minimum requirements 7+ years of work experience, with a significant portion in strategic / operational roles at ",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 23,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8171095": {
@@ -873,14 +918,14 @@
     "nus, not a requirement. Minimum requirements 12+ years of experience in strategy &amp; operations, data science, finance, product man",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 24,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:stripe/8053933": {
@@ -896,14 +941,14 @@
     "nus, not a requirement. Minimum requirements 7+ years of experience in strategy and operations, product strategy, product management",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 25,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:databricks/7803651002": {
@@ -919,14 +964,14 @@
     "sformation capabilities Experience: At least 15 years of experience in digital/AI transformation in enterprises, either as an operat",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
    "rank": 26,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:databricks/8948986002": {
@@ -942,14 +987,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
    "rank": 10,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:databricks/8439170002": {
@@ -965,14 +1010,14 @@
     "ining rigor, transparency, and auditability. 15+ years of experience in program/portfolio management, partner operations, or strategi",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
    "rank": 27,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "g:databricks/8582993002": {
@@ -988,14 +1033,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
    "rank": 11,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:sierra/03424869-528d-4db1-b099-5d7f736d1a39": {
@@ -1011,14 +1056,14 @@
     "ra's best foot forward WHAT YOU’LL BRING - 2-3 years of experience at a high-growth technology company in product operations, reven",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Sierra",
    "first": "2026-12-11",
    "previous": null,
    "rank": 12,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:sierra/ff028e8c-4406-4888-bfef-69646be37cb8": {
@@ -1034,14 +1079,14 @@
     "ons itself in government WHAT YOU'LL BRING - 2+ years of experience in proposal writing, technical writing, product operations, reve",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Sierra",
    "first": "2026-12-11",
    "previous": null,
    "rank": 13,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:sierra/375aac8b-28f9-4122-b739-706b2c8565bb": {
@@ -1057,14 +1102,14 @@
     "ng should invest next WHAT YOU'LL BRING: - 2-4 years of experience at a high-growth enterprise B2B technology company in marketing ",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Sierra",
    "first": "2026-12-11",
    "previous": null,
    "rank": 14,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:harvey/dd56ec18-3c16-42e0-89c1-2348b25c1a98": {
@@ -1080,14 +1125,14 @@
     " rather than pure analytics. WHAT YOU HAVE - 4+ years of experience in Revenue Operations, GTM Strategy & Operations, consulting, or",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Harvey",
    "first": "2026-12-11",
    "previous": null,
    "rank": 15,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:harvey/0eeba998-e84a-4f37-a8f5-2ddd7399bd50": {
@@ -1103,14 +1148,14 @@
     "and speed up sales execution WHAT YOU HAVE - 6+ years of experience in Revenue Operations, GTM Strategy & Operations, Consulting, or",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Harvey",
    "first": "2026-12-11",
    "previous": null,
    "rank": 16,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:ramp/afe866c3-3725-4416-9e5f-530ed89b295d": {
@@ -1126,14 +1171,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Ramp",
    "first": "2026-12-11",
    "previous": null,
    "rank": 17,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   },
   "a:ramp/fe280d10-4258-420a-b0bb-0dc9021bd803": {
@@ -1149,14 +1194,14 @@
     "",
     ""
    ],
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "active": true,
    "status": "Listed · employer feed",
    "company": "Ramp",
    "first": "2026-12-11",
    "previous": null,
    "rank": 18,
-   "ranked": "2026-12-11",
+   "ranked": "2026-12-12",
    "change": null
   }
  },
@@ -1174,10 +1219,10 @@
    "source": "https://www.kkr.com/about/our-people/rafael-rivera",
    "other": "Harvard Kennedy School",
    "status": "Verified · employer biography",
-   "previous": null,
+   "previous": 1,
    "rank": 1,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Jay Shah": {
    "first": "2026-12-11",
@@ -1192,10 +1237,10 @@
    "source": "https://www.kkr.com/about/our-people/jay-shah",
    "other": "",
    "status": "Verified · employer biography",
-   "previous": null,
+   "previous": 2,
    "rank": 2,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Sarah Smith": {
    "first": "2026-12-11",
@@ -1210,10 +1255,10 @@
    "source": "https://www.adventinternational.com/our-team/sarah-smith/",
    "other": "",
    "status": "Verified · employer biography",
-   "previous": null,
+   "previous": 3,
    "rank": 3,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Rodney Zemmel": {
    "first": "2026-12-11",
@@ -1228,10 +1273,10 @@
    "source": "https://www.blackstone.com/people/rodney-zemmel/",
    "other": "",
    "status": "Verified · employer biography",
-   "previous": null,
+   "previous": 7,
    "rank": 7,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "David Buckley": {
    "first": "2026-12-11",
@@ -1246,10 +1291,10 @@
    "source": "https://www.generalatlantic.com/people/david-buckley/",
    "other": "",
    "status": "Verified · employer biography",
-   "previous": null,
+   "previous": 8,
    "rank": 8,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Jasmine Azizi": {
    "first": "2026-12-11",
@@ -1262,10 +1307,10 @@
    "career": "Advent International",
    "status": "Extracted · review biography",
    "linkedin": "https://www.linkedin.com/in/jasmine-azizi-73913437/",
-   "previous": null,
+   "previous": 4,
    "rank": 4,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Johannes Arzner": {
    "first": "2026-12-11",
@@ -1278,10 +1323,10 @@
    "career": "Advent International",
    "status": "Extracted · review biography",
    "linkedin": "",
-   "previous": null,
+   "previous": 6,
    "rank": 6,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Irina Hemmers": {
    "first": "2026-12-11",
@@ -1296,10 +1341,10 @@
    "source": "https://www.thomabravo.com/team/irina-hemmers",
    "other": "Harvard Kennedy School",
    "status": "Verified · employer biography",
-   "previous": null,
+   "previous": 9,
    "rank": 9,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Neil Hunn": {
    "first": "2026-12-11",
@@ -1309,10 +1354,10 @@
    "focus": "Capital allocation in niche software",
    "source": "https://www.ropertech.com/about-us/executive-team",
    "status": "Verified · corporate publication",
-   "previous": null,
+   "previous": 5,
    "rank": 5,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Alex Taubman": {
    "first": "2026-12-11",
@@ -1322,10 +1367,10 @@
    "focus": "AI transformation after acquisitions",
    "source": "https://llmh.com/blog/next-century-of-great-companies",
    "status": "Verified · corporate publication",
-   "previous": null,
+   "previous": 10,
    "rank": 10,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Mike McKenna": {
    "title": "Chief Financial Officer",
@@ -1339,10 +1384,10 @@
    "possibleExit": null,
    "focus": "Chief Financial Officer",
    "status": "Extracted · review biography",
-   "previous": null,
+   "previous": 15,
    "rank": 15,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Austin Singhera": {
    "title": "Chief Executive Officer",
@@ -1356,10 +1401,10 @@
    "possibleExit": null,
    "focus": "Chief Executive Officer",
    "status": "Extracted · review biography",
-   "previous": null,
+   "previous": 16,
    "rank": 16,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Chris Sparling": {
    "title": "Co-founder, Executive Vice-Chairman",
@@ -1373,10 +1418,10 @@
    "possibleExit": null,
    "focus": "Co-founder, Executive Vice-Chairman",
    "status": "Extracted · review biography",
-   "previous": null,
+   "previous": 11,
    "rank": 11,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Andrew Wilkinson": {
    "title": "Co-founder, Executive Chairman",
@@ -1390,10 +1435,10 @@
    "possibleExit": null,
    "focus": "Co-founder, Executive Chairman",
    "status": "Extracted · review biography",
-   "previous": null,
+   "previous": 12,
    "rank": 12,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Rainer Blair": {
    "title": "President",
@@ -1407,10 +1452,10 @@
    "possibleExit": null,
    "focus": "President",
    "status": "Extracted · review biography",
-   "previous": null,
+   "previous": 14,
    "rank": 14,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   },
   "Robert F. Smith": {
    "title": "Founder, Chairman and CEO",
@@ -1424,104 +1469,60 @@
    "possibleExit": null,
    "focus": "Founder, Chairman and CEO",
    "status": "Extracted · review biography",
-   "previous": null,
+   "previous": 13,
    "rank": 13,
-   "ranked": "2026-12-11",
-   "change": null
+   "ranked": "2026-12-12",
+   "change": 0
   }
  },
  "health": {
   "YC hiring": "OK",
   "Google News": "robots",
-  "Roper Technologies website": "gaierror",
-  "Percepta leadership": "OK",
-  "Percepta website": "OK",
-  "Long Lake leadership": "OK",
+  "a:harvey": "OK",
+  "g:generalatlantic": "OK",
   "Berkshire Hathaway leadership": "OK",
   "Berkshire Hathaway website": "OK",
-  "Harvey leadership": "OK",
-  "Harvey website": "OK",
-  "Tiny leadership": "OK",
-  "Tiny website": "OK",
-  "a:percepta": "OK",
-  "Sierra leadership": "OK",
-  "Sierra website": "OK",
-  "Palantir leadership": "OK",
-  "Palantir website": "OK",
-  "Constellation Software leadership": "OK",
-  "Constellation Software website": "OK",
-  "Long Lake website": "OK",
-  "Fortive leadership": "OK",
-  "a:harvey": "OK",
-  "Blackstone website": "robots redirect",
-  "Danaher leadership": "OK",
   "l:palantir": "OK",
-  "a:sierra": "OK",
-  "Fortive website": "OK",
-  "Thrive Holdings leadership": "OK",
-  "Thrive Holdings website": "OK",
-  "TransDigm website": "403",
-  "Bain Capital website": "robots redirect",
-  "a:long-lake": "OK",
-  "Danaher website": "OK",
-  "Thoma Bravo website": "robots redirect",
-  "Anduril website": "robots redirect",
-  "Vista Equity Partners leadership": "OK",
-  "Apollo leadership": "OK",
-  "KKR Capstone leadership": "OK",
-  "General Atlantic leadership": "OK",
-  "General Atlantic website": "OK",
-  "Vista Equity Partners website": "OK",
-  "ServiceNow website": "robots redirect",
-  "Stripe leadership": "OK",
-  "Stripe website": "OK",
   "s:servicenow": "robots",
-  "g:andurilindustries": "CalledProcessError",
-  "Ramp leadership": "OK",
-  "Ramp website": "OK",
-  "Posh website": "robots redirect",
-  "KKR Capstone website": "OK",
-  "Apollo website": "OK",
-  "g:generalatlantic": "OK",
-  "BusinessOnBot leadership": "OK",
-  "BusinessOnBot website": "OK",
-  "a:ramp": "OK",
-  "Databricks leadership": "OK",
-  "Databricks website": "OK",
-  "Aravolta leadership": "OK",
-  "Aravolta website": "OK",
+  "a:long-lake": "OK",
   "g:stripe": "OK",
-  "Starcloud leadership": "OK",
-  "Starcloud website": "OK",
+  "Apollo leadership": "OK",
+  "Keye leadership": "OK",
+  "a:sierra": "OK",
   "g:databricks": "OK",
-  "Advent International leadership": "OK",
-  "Advent International website": "OK",
+  "a:percepta": "OK",
+  "Keye website": "OK",
+  "Apollo website": "OK",
+  "a:ramp": "OK",
+  "g:andurilindustries": "CalledProcessError",
+  "SiPhox Health leadership": "OK",
+  "SiPhox Health website": "domain",
   "GDELT": "429",
   "https://www.alumni.hbs.edu/": "OK",
   "https://www.mckinsey.com/alumni/news-and-events/global-news": "CalledProcessError",
   "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&type=8-K&output=atom": "robots 403 ",
-  "https://www.adventinternational.com/our-team/richard-abbott/": "OK",
-  "https://www.adventinternational.com/our-team/rocco-arcieri/": "OK",
-  "https://www.adventinternational.com/our-team/jasmine-azizi/": "OK",
-  "https://www.adventinternational.com/our-team/manuel-almagro/": "OK",
-  "https://www.adventinternational.com/our-team/johannes-arzner/": "OK",
-  "https://www.adventinternational.com/our-team/jorge-familiar-avalos/": "OK",
+  "https://www.adventinternational.com/our-team/akshay-alladi/": "OK",
+  "https://www.adventinternational.com/our-team/karamveer-arora/": "OK",
+  "https://www.adventinternational.com/our-team/khaled-amin/": "OK",
+  "https://www.adventinternational.com/our-team/alessandro-barbieri/": "OK",
+  "https://www.adventinternational.com/our-team/": "OK",
+  "https://www.adventinternational.com/our-team/priscila-antunes/": "OK",
   "Advent International team": "OK",
-  "https://www.kkr.com/about/our-people/joseph-bae": "OK",
-  "https://www.kkr.com/about/our-people/george-roberts": "OK",
-  "https://www.kkr.com/about/our-people/firm-advisors": "OK",
   "https://www.kkr.com/about/our-people/henry-kravis": "OK",
+  "https://www.kkr.com/about/our-people/robert-lewin": "OK",
   "https://www.kkr.com/about/our-people/katie-sudol": "OK",
   "https://www.kkr.com/about/our-people/scott-nuttall": "OK",
+  "https://www.kkr.com/about/our-people/george-roberts": "OK",
+  "https://www.kkr.com/about/our-people/firm-advisors": "OK",
   "KKR Capstone team": "OK",
-  "https://www.generalatlantic.com/people/ashley-lee/": "OK",
-  "https://www.generalatlantic.com/people/lara-devieux/": "OK",
-  "https://www.generalatlantic.com/people/chloe-brown/": "OK",
-  "https://www.generalatlantic.com/people/donghoon-lee/": "OK",
-  "https://www.generalatlantic.com/people/caitlin-monsky/": "OK",
-  "https://www.generalatlantic.com/people/wilson-bowen/": "OK",
+  "https://www.generalatlantic.com/people/victor-li/": "OK",
+  "https://www.generalatlantic.com/people/carole-james/": "OK",
+  "https://www.generalatlantic.com/people/steven-denning/": "OK",
+  "https://www.generalatlantic.com/people/brian-walsh/": "OK",
+  "https://www.generalatlantic.com/people/aanchal-chadha/": "OK",
+  "https://www.generalatlantic.com/people/christopher-disibio/": "OK",
   "General Atlantic team": "OK"
  },
- "updated": "2026-12-11T16:42:34.448081-06:00",
+ "updated": "2026-12-12T22:17:54.399336-06:00",
  "leads": {}
 }
