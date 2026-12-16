@@ -36,9 +36,9 @@
    "careers": "https://llmh.com/careers",
    "scanned": "2026-12-11",
    "previous": 8,
-   "rank": 9,
+   "rank": 8,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Percepta": {
    "first": "2026-12-11",
@@ -59,9 +59,9 @@
    },
    "scanned": "2026-12-11",
    "previous": 6,
-   "rank": 7,
+   "rank": 6,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Sierra": {
    "first": "2026-12-11",
@@ -81,9 +81,9 @@
    },
    "scanned": "2026-12-13",
    "previous": 9,
-   "rank": 10,
+   "rank": 9,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Palantir": {
    "first": "2026-12-11",
@@ -103,9 +103,9 @@
    },
    "scanned": "2026-12-11",
    "previous": 7,
-   "rank": 8,
+   "rank": 7,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Harvey": {
    "first": "2026-12-11",
@@ -125,9 +125,9 @@
    },
    "scanned": "2026-12-11",
    "previous": 10,
-   "rank": 13,
+   "rank": 12,
    "ranked": "2026-12-15",
-   "change": -3
+   "change": -2
   },
   "Constellation Software": {
    "first": "2026-12-11",
@@ -281,9 +281,9 @@
    "history": {},
    "scanned": "2026-12-11",
    "previous": 5,
-   "rank": 6,
+   "rank": 5,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Apollo": {
    "first": "2026-12-11",
@@ -340,9 +340,9 @@
    },
    "scanned": "2026-12-11",
    "previous": 4,
-   "rank": 5,
+   "rank": 4,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Advent International": {
    "first": "2026-12-11",
@@ -391,9 +391,9 @@
    "history": {},
    "scanned": "2026-12-11",
    "previous": 3,
-   "rank": 4,
+   "rank": 3,
    "ranked": "2026-12-15",
-   "change": -1
+   "change": 0
   },
   "Stripe": {
    "first": "2026-12-11",
@@ -409,13 +409,13 @@
     "2026-12-11": 16,
     "2026-12-12": 16,
     "2026-12-13": 16,
-    "2026-12-15": 17
+    "2026-12-15": 16
    },
    "scanned": "2026-12-11",
    "previous": 11,
-   "rank": 3,
+   "rank": 10,
    "ranked": "2026-12-15",
-   "change": 8
+   "change": 1
   },
   "Databricks": {
    "first": "2026-12-11",
@@ -431,13 +431,13 @@
     "2026-12-11": 4,
     "2026-12-12": 4,
     "2026-12-13": 4,
-    "2026-12-15": 4
+    "2026-12-15": 3
    },
    "scanned": "2026-12-11",
    "previous": 12,
-   "rank": 11,
+   "rank": 13,
    "ranked": "2026-12-15",
-   "change": 1
+   "change": -1
   },
   "Ramp": {
    "first": "2026-12-11",
@@ -457,9 +457,9 @@
    },
    "scanned": "2026-12-11",
    "previous": 13,
-   "rank": 12,
+   "rank": 11,
    "ranked": "2026-12-15",
-   "change": 1
+   "change": 2
   },
   "Anduril": {
    "first": "2026-12-11",
@@ -655,14 +655,15 @@
     ""
    ],
    "checked": "2026-12-15",
-   "active": true,
+   "active": false,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 2,
    "ranked": "2026-12-15",
-   "change": null
+   "change": null,
+   "closed": "2026-12-15"
   },
   "g:stripe/8421413": {
    "title": "Business Operations",
@@ -683,7 +684,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 3,
+   "rank": 2,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -701,14 +702,15 @@
     ""
    ],
    "checked": "2026-12-15",
-   "active": true,
+   "active": false,
    "status": "Listed · employer feed",
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
    "rank": 4,
    "ranked": "2026-12-15",
-   "change": null
+   "change": null,
+   "closed": "2026-12-15"
   },
   "g:stripe/8329719": {
    "title": "Marketing Strategy & Operations Business Partner, OCMO",
@@ -729,7 +731,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 19,
+   "rank": 16,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -752,7 +754,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 20,
+   "rank": 17,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -775,7 +777,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 5,
+   "rank": 3,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -798,7 +800,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 21,
+   "rank": 18,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -821,7 +823,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 6,
+   "rank": 4,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -844,7 +846,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 7,
+   "rank": 5,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -867,7 +869,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 8,
+   "rank": 6,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -890,7 +892,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 9,
+   "rank": 7,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -913,7 +915,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 22,
+   "rank": 19,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -936,7 +938,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 23,
+   "rank": 20,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -959,7 +961,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 24,
+   "rank": 21,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -982,7 +984,7 @@
    "company": "Stripe",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 25,
+   "rank": 22,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1005,7 +1007,7 @@
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 26,
+   "rank": 23,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1023,14 +1025,15 @@
     ""
    ],
    "checked": "2026-12-15",
-   "active": true,
+   "active": false,
    "status": "Listed · employer feed",
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
    "rank": 10,
    "ranked": "2026-12-15",
-   "change": null
+   "change": null,
+   "closed": "2026-12-15"
   },
   "g:databricks/8439170002": {
    "title": "Sr. Strategy & Operations Program Lead, Accenture Business Group",
@@ -1051,7 +1054,7 @@
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 27,
+   "rank": 24,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1074,7 +1077,7 @@
    "company": "Databricks",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 11,
+   "rank": 8,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1097,7 +1100,7 @@
    "company": "Sierra",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 12,
+   "rank": 9,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1120,7 +1123,7 @@
    "company": "Sierra",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 13,
+   "rank": 10,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1143,7 +1146,7 @@
    "company": "Sierra",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 14,
+   "rank": 11,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1190,7 +1193,7 @@
    "company": "Harvey",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 15,
+   "rank": 12,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1213,7 +1216,7 @@
    "company": "Ramp",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 16,
+   "rank": 13,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1236,7 +1239,7 @@
    "company": "Ramp",
    "first": "2026-12-11",
    "previous": null,
-   "rank": 17,
+   "rank": 14,
    "ranked": "2026-12-15",
    "change": null
   },
@@ -1259,7 +1262,30 @@
    "company": "Stripe",
    "first": "2026-12-15",
    "previous": null,
-   "rank": 18,
+   "rank": 15,
+   "ranked": "2026-12-15",
+   "change": null
+  },
+  "g:stripe/8476324": {
+   "title": "Strategy & Operations Business Partner, International Renewals",
+   "role": "Strategy & Operations",
+   "source": "https://stripe.com/jobs/search?gh_jid=8476324",
+   "location": "Dublin",
+   "pay": "",
+   "posted": "2026-12-15",
+   "evidence": [
+    "",
+    "",
+    "nus, not a requirement. Minimum requirements 7+ years of work experience, with a significant portion in strategy, operations, or consulti",
+    ""
+   ],
+   "checked": "2026-12-15",
+   "active": true,
+   "status": "Listed · employer feed",
+   "company": "Stripe",
+   "first": "2026-12-15",
+   "previous": null,
+   "rank": 25,
    "ranked": "2026-12-15",
    "change": null
   }
@@ -1554,18 +1580,18 @@
   "YC hiring": "OK",
   "Google News": "robots",
   "a:sierra": "OK",
-  "g:stripe": "OK",
-  "s:servicenow": "robots",
-  "a:percepta": "OK",
   "g:databricks": "OK",
+  "s:servicenow": "robots",
+  "a:ramp": "OK",
   "l:palantir": "OK",
-  "a:harvey": "OK",
   "g:generalatlantic": "OK",
+  "a:percepta": "OK",
+  "g:stripe": "OK",
   "NetworkOcean leadership": "OK",
   "NetworkOcean website": "OK",
-  "a:ramp": "OK",
-  "g:andurilindustries": "CalledProcessError",
   "a:long-lake": "OK",
+  "g:andurilindustries": "CalledProcessError",
+  "a:harvey": "OK",
   "GDELT": "429",
   "https://www.alumni.hbs.edu/": "OK",
   "https://www.mckinsey.com/alumni/news-and-events/global-news": "CalledProcessError",
@@ -1592,6 +1618,6 @@
   "https://www.generalatlantic.com/people/danielle-ritchie/": "OK",
   "General Atlantic team": "OK"
  },
- "updated": "2026-12-15T03:59:05.320755-06:00",
+ "updated": "2026-12-15T23:52:30.878992-06:00",
  "leads": {}
 }
